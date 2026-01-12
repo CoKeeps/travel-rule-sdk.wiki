@@ -981,7 +981,7 @@ Debug output includes:
 
 ## License
 
-
+Travel Rule SDK is released under the [MIT License](https://opensource.org/licenses/MIT).
 
 ---
 
