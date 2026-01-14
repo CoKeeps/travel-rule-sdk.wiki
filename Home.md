@@ -970,8 +970,8 @@ Debug output includes:
 
 ## Version History
 
-- **0.0.3**: PrePublish Update
-  - Added prePublish script to publish latest build.
+- **0.0.3**: prepublishOnly Update
+  - Added prepublishOnly script to publish latest build.
 - **0.0.2**: Bundler update
   - Added tsdown bundler
   - Dual build output (ESM + CJS)
