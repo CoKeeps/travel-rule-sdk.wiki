@@ -971,7 +971,7 @@ Debug output includes:
 ## Version History
 
 - **0.0.2**: Bundler update
-  - Added tsup bundler
+  - Added tsdown bundler
   - Dual build output (ESM + CJS)
 - **0.0.1**: Initial release
   - OAuth 2.0 authentication
