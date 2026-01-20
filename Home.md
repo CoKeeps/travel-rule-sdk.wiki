@@ -323,7 +323,7 @@ console.log('Access token:', tokenResponse.access_token);
 console.log('Expires in:', tokenResponse.expires_in, 'seconds');
 
 // Step 3: Use token for API calls
-const message = await client.getMessage(tokenResponse.access_token, 'message-id');
+const message = await client.getMessage(tokenResponse.access_token, <message-id>);
 ```
 
 ### Automatic Authentication
@@ -333,7 +333,7 @@ const message = await client.getMessage(tokenResponse.access_token, 'message-id'
 const tokenResponse = await client.authenticate(vaspKeys);
 
 // Or use convenience methods that handle auth automatically
-const message = await client.getMessageWithAuth(vaspKeys, 'message-id');
+const message = await client.getMessageWithAuth(vaspKeys, <message-id>);
 const response = await client.sendMessageWithAuth(vaspKeys, messageData);
 ```
 
@@ -367,7 +367,7 @@ The client assertion is a JWT that proves the client's identity:
 
 ```typescript
 // Generate client assertion manually
-const assertion = await client.getClientAssertion('your-vasp-id');
+const assertion = await client.getClientAssertion(<your-vasp-id>);
 ```
 
 ### DPoP Proof
@@ -705,7 +705,7 @@ const token = await client.authenticate(vaspKeys);
 Generates a client assertion JWT for OAuth authentication.
 
 ```typescript
-const assertion = await client.getClientAssertion('your-vasp-id');
+const assertion = await client.getClientAssertion(<your-vasp-id>);
 ```
 
 ##### `getDpopProof(purpose, accessToken?, messageID?, htm?): Promise<string>`
@@ -749,7 +749,7 @@ const response = await client.sendMessageWithAuth(vaspKeys, messageData);
 Retrieves and decrypts a travel rule message.
 
 ```typescript
-const message = await client.getMessage(accessToken, 'message-id');
+const message = await client.getMessage(accessToken, <message-id>);
 ```
 
 ##### `getMessageWithAuth(vaspKeys: VaspKeys, messageID: string): Promise<MessageFormData>`
@@ -757,7 +757,7 @@ const message = await client.getMessage(accessToken, 'message-id');
 Retrieves a message with automatic authentication.
 
 ```typescript
-const message = await client.getMessageWithAuth(vaspKeys, 'message-id');
+const message = await client.getMessageWithAuth(vaspKeys, <message-id>);
 ```
 
 ### Factory Function
