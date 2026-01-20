@@ -997,7 +997,8 @@ Debug output includes:
 ---
 
 ## Version History
-
+- **0.0.4**: Errors and Verify
+  - Added better error handling, and a build verification strip.
 - **0.0.3**: prepublishOnly Update
   - Added prepublishOnly script to publish latest build.
 - **0.0.2**: Bundler update
