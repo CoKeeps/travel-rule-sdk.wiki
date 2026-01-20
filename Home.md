@@ -201,7 +201,35 @@ async function main() {
       ivms101Version: '1.0',
       messageId: 'msg-123',
       createdAt: new Date().toISOString(),
-      // ... message data
+      transfer: {
+        direction: 'OUTBOUND',
+        asset: 'USDT',
+        amount: '1000.00',
+        network: 'TRC20',
+        txHash: '0x...',
+        originatingAddress: 'TWallet...',
+        beneficiaryAddress: 'TWallet...',
+      },
+      originatingVasp: { vaspName: 'My VASP' },
+      beneficiaryVasp: { vaspName: 'Partner VASP' },
+      originator: {
+        type: 'NATURAL',
+        name: {
+          nameIdentifier: [{
+            primaryIdentifier: 'John',
+            nameIdentifierType: 'LEGL',
+          }],
+        },
+      },
+      beneficiary: {
+        type: 'NATURAL',
+        name: {
+          nameIdentifier: [{
+            primaryIdentifier: 'Jane',
+            nameIdentifierType: 'LEGL',
+          }],
+        },
+      },
     });
 
     console.log('Message sent:', sendResponse.messageId);
